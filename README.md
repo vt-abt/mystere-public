@@ -9,6 +9,9 @@
 ╚═╝     ╚═╝   ╚═╝   ╚══════╝   ╚═╝   ╚══════╝╚═╝  ╚═╝╚══════╝
 ```
 
+**NEW UPDATE DROPPING SOON! STAY TUNED**
+PoV- The update will be big
+
 **No single party can read anything alone.**
 
 ---
